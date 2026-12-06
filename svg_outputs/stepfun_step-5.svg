@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <title>Pelican riding a bicycle</title>
+  <desc>A cheerful white pelican with a large orange beak pedaling a red bicycle.</desc>
+
+  <!-- Background -->
+  <rect width="800" height="600" fill="#dff4ff"/>
+  <circle cx="680" cy="110" r="45" fill="#ffd966"/>
+  <g fill="#ffffff" opacity="0.85">
+    <path d="M90 120c0-18 14-32 32-32 6-20 24-34 45-34 22 0 40 15 45 35 18-1 32 13 32 31H90Z"/>
+    <path d="M560 180c0-14 11-25 25-25 5-16 20-27 37-27 18 0 33 12 37 28 15-1 27 10 27 24h-126Z"/>
+  </g>
+  <ellipse cx="400" cy="548" rx="290" ry="22" fill="#b0bec5" opacity="0.45"/>
+  <line x1="60" y1="550" x2="740" y2="550" stroke="#90a4ae" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Wheels -->
+  <g>
+    <circle cx="250" cy="450" r="95" fill="#f8fbfd" stroke="#263238" stroke-width="11"/>
+    <circle cx="250" cy="450" r="80" fill="none" stroke="#90a4ae" stroke-width="4"/>
+    <g stroke="#90a4ae" stroke-width="2">
+      <line x1="250" y1="450" x2="250" y2="370"/>
+      <line x1="250" y1="450" x2="306" y2="394"/>
+      <line x1="250" y1="450" x2="330" y2="450"/>
+      <line x1="250" y1="450" x2="306" y2="506"/>
+      <line x1="250" y1="450" x2="250" y2="530"/>
+      <line x1="250" y1="450" x2="194" y2="506"/>
+      <line x1="250" y1="450" x2="170" y2="450"/>
+      <line x1="250" y1="450" x2="194" y2="394"/>
+    </g>
+    <circle cx="250" cy="450" r="13" fill="#263238"/>
+    <circle cx="250" cy="450" r="5" fill="#90a4ae"/>
+  </g>
+
+  <g>
+    <circle cx="550" cy="450" r="95" fill="#f8fbfd" stroke="#263238" stroke-width="11"/>
+    <circle cx="550" cy="450" r="80" fill="none" stroke="#90a4ae" stroke-width="4"/>
+    <g stroke="#90a4ae" stroke-width="2">
+      <line x1="550" y1="450" x2="550" y2="370"/>
+      <line x1="550" y1="450" x2="606" y2="394"/>
+      <line x1="550" y1="450" x2="630" y2="450"/>
+      <line x1="550" y1="450" x2="606" y2="506"/>
+      <line x1="550" y1="450" x2="550" y2="530"/>
+      <line x1="550" y1="450" x2="494" y2="506"/>
+      <line x1="550" y1="450" x2="470" y2="450"/>
+      <line x1="550" y1="450" x2="494" y2="394"/>
+    </g>
+    <circle cx="550" cy="450" r="13" fill="#263238"/>
+    <circle cx="550" cy="450" r="5" fill="#90a4ae"/>
+  </g>
+
+  <!-- Bicycle frame -->
+  <g fill="none" stroke="#e53935" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="250" y1="450" x2="350" y2="320"/>
+    <line x1="350" y1="320" x2="400" y2="450"/>
+    <line x1="400" y1="450" x2="250" y2="450"/>
+    <line x1="350" y1="320" x2="505" y2="320"/>
+    <line x1="505" y1="320" x2="400" y2="450"/>
+    <line x1="505" y1="320" x2="525" y2="370"/>
+    <line x1="525" y1="370" x2="550" y2="450"/>
+    <line x1="400" y1="450" x2="525" y2="370"/>
+  </g>
+
+  <!-- Handlebars and seat -->
+  <path d="M505 320 L485 270 Q483 260 495 260 L535 260"
+        fill="none" stroke="#263238" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="520" y1="260" x2="548" y2="260" stroke="#455a64" stroke-width="10" stroke-linecap="round"/>
+  <path d="M330 307 Q350 293 375 307 L380 318 L325 318 Z" fill="#263238"/>
+
+  <!-- Cranks and pedals -->
+  <circle cx="400" cy="450" r="20" fill="#263238"/>
+  <circle cx="400" cy="450" r="8" fill="#90a4ae"/>
+  <line x1="400" y1="450" x2="430" y2="470" stroke="#263238" stroke-width="7" stroke-linecap="round"/>
+  <line x1="400" y1="450" x2="370" y2="430" stroke="#263238" stroke-width="7" stroke-linecap="round"/>
+  <line x1="413" y1="474" x2="447" y2="474" stroke="#263238" stroke-width="8" stroke-linecap="round"/>
+  <line x1="353" y1="430" x2="387" y2="430" stroke="#263238" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Pelican legs -->
+  <g fill="none" stroke="#fb8c00" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M325 325 L335 405 L370 430"/>
+    <path d="M370 330 L390 395 L430 470"/>
+  </g>
+  <path d="M358 426 L385 426" fill="none" stroke="#fb8c00" stroke-width="10" stroke-linecap="round"/>
+  <path d="M419 466 L447 466" fill="none" stroke="#fb8c00" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Pelican tail -->
+  <path d="M305 275 Q255 265 235 245 Q260 270 292 258 Z"
+        fill="#ffffff" stroke="#263238" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M300 285 Q250 286 230 270 Q260 288 292 292 Z"
+        fill="#ffffff" stroke="#263238" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Pelican body -->
+  <ellipse cx="350" cy="280" rx="85" ry="72" transform="rotate(-8 350 280)"
+           fill="#ffffff" stroke="#263238" stroke-width="4"/>
+
+  <!-- Pelican wing -->
+  <path d="M315 262 C340 242 388 244 414 272 C399 306 355 322 320 304 C306 295 305 277 315 262 Z"
+        fill="#eef5f7" stroke="#263238" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M326 282 Q355 292 390 277" fill="none" stroke="#b0bec5" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Pelican neck -->
+  <path d="M390 255 C418 246 420 215 434 192 C445 175 458 166 475 172 C493 179 497 202 485 219 C474 234 459 235 445 249 C431 263 424 278 409 288 Z"
+        fill="#ffffff" stroke="#263238" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Pelican head -->
+  <circle cx="475" cy="175" r="32" fill="#ffffff" stroke="#263238" stroke-width="4"/>
+  <circle cx="485" cy="168" r="5" fill="#263238"/>
+  <circle cx="486.5" cy="166.5" r="1.5" fill="#ffffff"/>
+
+  <!-- Pelican beak and pouch -->
+  <path d="M500 176 Q570 168 645 186 Q652 188 645 193 L505 196 Z"
+        fill="#ffa726" stroke="#263238" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M505 196 L645 193 Q590 235 532 246 Q500 236 505 196 Z"
+        fill="#ffcc80" stroke="#263238" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M510 196 L640 194" fill="none" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+  <path d="M535 180 L545 182" fill="none" stroke="#8d5524" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Motion accents -->
+  <g fill="none" stroke="#81d4fa" stroke-width="5" stroke-linecap="round">
+    <line x1="125" y1="420" x2="175" y2="420"/>
+    <line x1="100" y1="450" x2="155" y2="450"/>
+    <line x1="130" y1="480" x2="170" y2="480"/>
+  </g>
+</svg>

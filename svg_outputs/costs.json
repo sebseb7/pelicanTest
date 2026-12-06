@@ -69,5 +69,11 @@
   "meta/muse-spark-open": 0.01389395,
   "google/gemini-4-hydrogen": 0.044046,
   "tencent/hy4-flash": 0.0013415605,
-  "google/gemini-4-neon": 0.123837
+  "google/gemini-4-neon": 0.123837,
+  "qwen/qwen4-35b-a3b": 0.0017349,
+  "z-ai/glm-5.4": 0.0411342,
+  "stepfun/step-5": 0.0140467,
+  "openai/gpt-6.2-astra": 0.06088,
+  "openai/gpt-6.2-sol": 0.0108,
+  "google/gemini-4-carbon": 0.101716
 }

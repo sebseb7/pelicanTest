@@ -83,6 +83,13 @@ const MODELS = [
     'google/gemini-4-hydrogen',
     'tencent/hy4-flash',
     'google/gemini-4-neon',
+    'qwen/qwen4-35b-a3b',
+    'z-ai/glm-5.4',
+    'stepfun/step-5',
+    'openai/gpt-6.2-astra',
+    'openai/gpt-6.2-sol',
+    'google/gemini-4-carbon',
+
 ];
 
 // Ensure output directory exists

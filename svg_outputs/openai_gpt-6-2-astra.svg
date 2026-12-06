@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" role="img" aria-labelledby="title desc">
+  <title id="title">A pelican riding a bicycle</title>
+  <desc id="desc">A white pelican with a golden bill and a windblown red scarf pedals a turquoise bicycle along the beach.</desc>
+
+  <rect width="640" height="440" rx="24" fill="#e5f5f2"/>
+  <circle cx="528" cy="85" r="39" fill="#ffdc88"/>
+  <path d="M0 294 Q100 284 210 294 T430 294 T650 294 V440 H0Z" fill="#b4ded7"/>
+  <path d="M0 316 Q130 304 290 316 T640 311 V440 H0Z" fill="#f5e5c7"/>
+  <ellipse cx="318" cy="386" rx="218" ry="9" fill="#ddcfb5"/>
+
+  <!-- Wheels and spokes -->
+  <defs>
+    <g id="wheel">
+      <circle r="63" fill="#ffffff" fill-opacity=".28" stroke="#263e45" stroke-width="8"/>
+      <circle r="57" fill="none" stroke="#faf6e8" stroke-width="3"/>
+      <path d="M-56 0H56 M0-56V56 M-40-40L40 40 M-40 40L40-40 M-52-22L52 22 M-52 22L52-22 M-22-52L22 52 M-22 52L22-52" fill="none" stroke="#8aa8a5" stroke-width="1.6"/>
+      <circle r="6" fill="#263e45"/>
+    </g>
+  </defs>
+  <use href="#wheel" x="181" y="320"/>
+  <use href="#wheel" x="455" y="320"/>
+
+  <!-- Bicycle -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M181 320L247 224L303 320Z M247 224L413 212L303 320 M455 320L413 212" stroke="#167f83" stroke-width="9"/>
+    <path d="M413 212L401 179Q400 173 410 173H432 M247 224L237 204" stroke="#32515a" stroke-width="6"/>
+    <path d="M215 202Q235 195 257 202" stroke="#754738" stroke-width="11"/>
+    <path d="M421 173H435" stroke="#754738" stroke-width="8"/>
+    <circle cx="303" cy="320" r="12" fill="#ebc98e" stroke="#32515a" stroke-width="4"/>
+    <path d="M281 336L325 304 M271 336H290 M316 304H335" stroke="#32515a" stroke-width="5"/>
+  </g>
+
+  <!-- Far leg -->
+  <path d="M254 190Q287 216 303 243L278 324L291 332Q281 337 269 331L289 246L240 205Z" fill="#d68b39" stroke="#875834" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Body, curling neck, and head -->
+  <path d="M139 139Q170 149 195 145Q222 130 259 138Q291 145 307 126Q319 109 321 83Q322 55 343 49Q366 43 379 61Q385 71 380 83Q368 91 358 86Q349 93 349 115Q349 159 315 186Q281 212 234 202Q201 196 176 171Q151 164 139 139Z" fill="#fffdf3" stroke="#354952" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Bill and pouch -->
+  <path d="M371 69Q413 74 481 91Q456 111 421 117Q388 122 370 86Z" fill="#f6ba5b" stroke="#805332" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M371 69Q413 71 484 89Q486 94 479 97L475 92Q424 91 372 81Z" fill="#ffd585" stroke="#805332" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="362" cy="63" r="4.5" fill="#253941"/>
+  <circle cx="363" cy="62" r="1.3" fill="white"/>
+
+  <!-- Scarf blowing back -->
+  <path d="M340 102Q317 112 295 96Q272 79 246 90L255 96L244 103Q271 96 288 110Q310 128 341 113Z" fill="#dc594b" stroke="#93453d" stroke-width="3"/>
+  <path d="M322 99Q334 106 350 102L349 114Q334 119 319 111Z" fill="#ef715d" stroke="#93453d" stroke-width="3"/>
+
+  <!-- Near leg and webbed foot on the raised pedal -->
+  <path d="M269 194Q291 204 325 220Q334 225 331 235L318 290L335 298Q326 304 309 299L319 233Q284 225 260 208" fill="#f2ae4e" stroke="#875834" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Outstretched wing resting on the handlebar -->
+  <path d="M214 157Q242 145 271 156Q314 176 354 171Q385 169 415 166Q426 166 425 172Q413 181 383 185Q335 195 285 185Q243 183 221 171" fill="#f5f3e8" stroke="#354952" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M278 169Q320 184 361 178 M254 169Q275 179 298 180" fill="none" stroke="#c6d3cd" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- A little motion -->
+  <path d="M97 277H65 M90 290H47 M101 303H78" fill="none" stroke="#82bcb6" stroke-width="4" stroke-linecap="round"/>
+</svg>

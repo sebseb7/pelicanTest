@@ -75,5 +75,6 @@
   "stepfun/step-5": 0.0140467,
   "openai/gpt-6.2-astra": 0.06088,
   "openai/gpt-6.2-sol": 0.0108,
-  "google/gemini-4-carbon": 0.101716
+  "google/gemini-4-carbon": 0.101716,
+  "openai/gpt-6.3-astra": 0.1244
 }

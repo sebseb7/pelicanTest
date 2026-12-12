@@ -89,7 +89,7 @@ const MODELS = [
     'openai/gpt-6.2-astra',
     'openai/gpt-6.2-sol',
     'google/gemini-4-carbon',
-
+    'openai/gpt-6.3-astra',
 ];
 
 // Ensure output directory exists

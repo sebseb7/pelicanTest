@@ -90,6 +90,7 @@ const MODELS = [
     'openai/gpt-6.2-sol',
     'google/gemini-4-carbon',
     'openai/gpt-6.3-astra',
+    'deepseek/deepseek-v4.1-flash-1214'
 ];
 
 // Ensure output directory exists
